@@ -1,5 +1,5 @@
 Our community is carrying out a number of experiments to assess and rank skill scores under various circumstances.
-The following is a list of experiments along with their status and a short description.
+The following is a list of experiments along with their status.
 ***
 
 ### [Experiment 1: Duffing blending](https://github.com/maynard572/EPSIS/tree/master/experiments/1_DuffingBlending)
