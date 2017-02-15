@@ -1,7 +1,9 @@
 # EPSIS
 ## The open community to rank skill scores.
 ***
-[____Our mission__](https://github.com/maynard572/EPSIS/wiki/Our-mission)   [__Our people__](https://github.com/maynard572/EPSIS/wiki/Our-people)   [__Our experiments____](https://github.com/maynard572/EPSIS/wiki/Our-experiments)
+[Our mission](https://github.com/maynard572/EPSIS/wiki/Our-mission)   
+[Our people](https://github.com/maynard572/EPSIS/wiki/Our-people)   
+[Our experiments](https://github.com/maynard572/EPSIS/wiki/Our-experiments)
 ***
 Welcome to the EPSIS wiki.
 EPSIS is a community of statisticians and forecasters who are exploring a variety of skill scores.  
